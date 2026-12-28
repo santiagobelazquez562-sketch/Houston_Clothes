@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOUSTON CLOTHES — Indumentaria Masculina & Calzado | Formosa</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            hc: {
+              black: '#000000',
+              white: '#FFFFFF',
+              gray50: '#FAFAFA',
+              gray100: '#F5F5F5',
+              gray200: '#E5E5E5',
+              gray400: '#A3A3A3',
+              gray600: '#666666',
+              gray900: '#111111',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Helvetica Neue', sans-serif;
+      background-color: #FFFFFF;
+      color: #000000;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* Custom scrollbar minimalista */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5F5F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #000000;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-white text-black min-h-screen flex flex-col">
+
+  <!-- Barra superior informativa -->
+  <div class="bg-black text-white text-[11px] tracking-[0.18em] uppercase text-center py-2 px-4 font-medium">
+    Hipólito Yrigoyen 1106, Formosa Capital &nbsp;•&nbsp; Efectivo / Transferencia &nbsp;•&nbsp; Pedidos por WhatsApp
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E5E5E5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="#inicio" class="text-base sm:text-lg font-extrabold tracking-[0.22em] uppercase whitespace-nowrap flex items-center gap-2">
+        <span class="w-2.5 h-2.5 bg-black inline-block"></span>
+        HOUSTON CLOTHES
+      </a>
+
+      <!-- Navegación Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-semibold tracking-[0.15em] uppercase text-[#666666]">
+        <a href="#catalogo" class="hover:text-black transition-colors">Catálogo</a>
+        <a href="#info" class="hover:text-black transition-colors">Ubicación y Horarios</a>
+      </nav>
+
+      <!-- Acciones -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Botón Panel Admin discreto -->
+        <button
+          id="openAdminBtn"
+          type="button"
+          class="text-[11px] font-medium tracking-[0.1em] uppercase text-[#666666] hover:text-black border border-transparent hover:border-[#E5E5E5] px-2.5 py-1.5 rounded-md transition-all flex items-center gap-1.5"
+          title="Panel de Administración"
+        >
+          <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Panel Admin</span>
+        </button>
+
+        <!-- Botón Carrito -->
+        <button
+          id="openCartBtn"
+          type="button"
+          class="relative flex items-center gap-2 bg-black text-white px-3.5 py-2 rounded-md text-xs font-semibold tracking-[0.12em] uppercase hover:bg-[#222222] transition-colors"
+        >
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Carrito</span>
+          <span
+            id="cartCountBadge"
+            class="bg-white text-black text-[10px] font-bold px-1.5 py-0.5 rounded-full min-w-[20px] text-center leading-none"
+          >0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Minimalista -->
+    <section id="inicio" class="border-b border-[#E5E5E5] bg-[#FAFAFA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#666666] border border-[#E5E5E5] bg-white px-3 py-1 rounded-full">
+            <span>Indumentaria Masculina & Calzado</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.03em] leading-[1.05] text-black uppercase">
+            Estilo urbano,<br />simple y sobrio.
+          </h1>
+          <p class="text-sm sm:text-base text-[#666666] max-w-xl leading-relaxed">
+            Prendas seleccionadas y zapatillas para hombre en Formosa Capital. Consultá stock real por talle y armá tu pedido directo por WhatsApp.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a
+              href="#catalogo"
+              class="inline-flex items-center justify-center gap-2 bg-black text-white px-7 py-3.5 rounded-md text-xs font-semibold tracking-[0.16em] uppercase hover:bg-[#222222] transition-colors"
+            >
+              Ver catálogo
+              <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+            </a>
+            <a
+              href="https://wa.me/5493704013338"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 bg-white text-black border border-black px-6 py-3.5 rounded-md text-xs font-semibold tracking-[0.14em] uppercase hover:bg-black hover:text-white transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Gráfico minimalista editorial B&N -->
+        <div class="lg:col-span-5">
+          <div class="bg-black text-white p-8 sm:p-10 rounded-lg relative overflow-hidden aspect-[4/3] flex flex-col justify-between">
+            <div class="flex items-center justify-between text-[11px] tracking-[0.2em] uppercase text-white/70">
+              <span>EST. FORMOSA</span>
+              <span>@HOUSTON_CLOTHES</span>
+            </div>
+            <div class="my-auto flex items-center justify-center opacity-90">
+              <svg viewBox="0 0 240 120" class="w-full max-w-[260px] h-auto" fill="none" stroke="#FFFFFF" stroke-width="1.5">
+                <rect x="20" y="20" width="200" height="80" stroke-opacity="0.3" />
+                <path d="M50 82 L80 42 L105 62 L135 38 L185 82 Z" stroke-opacity="0.15" />
+                <text x="120" y="66" text-anchor="middle" fill="#FFFFFF" stroke="none" font-size="28" font-weight="800" letter-spacing="8">HC</text>
+                <line x1="65" y1="82" x2="175" y2="82" stroke-opacity="0.5" />
+              </svg>
+            </div>
+            <div class="flex items-center justify-between text-[11px] tracking-[0.16em] uppercase text-white/70">
+              <span>H. Yrigoyen 1106</span>
+              <span>Efectivo / Transf.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo -->
+    <section id="catalogo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#666666] mb-1">Colección</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-[-0.02em] uppercase">Catálogo</h2>
+        </div>
+        <p id="productCountLabel" class="text-xs text-[#666666] tracking-[0.08em] uppercase"></p>
+      </div>
+
+      <!-- Filtros por categoría -->
+      <div id="categoryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-8 border-b border-[#E5E5E5]">
+        <!-- Renderizado por JS -->
+      </div>
+
+      <!-- Grid de productos -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Renderizado por JS -->
+      </div>
+    </section>
+
+    <!-- Información del local -->
+    <section id="info" class="border-t border-[#E5E5E5] bg-[#FAFAFA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="mb-10">
+          <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-[#666666] mb-1">Encontranos</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-[-0.02em] uppercase">Ubicación y Horarios</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Dirección -->
+          <div class="bg-white border border-[#E5E5E5] rounded-lg p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-black text-white rounded-md flex items-center justify-center mb-4">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-xs font-bold tracking-[0.16em] uppercase mb-2">Dirección</h3>
+              <p class="text-base font-semibold text-black">Hipólito Yrigoyen 1106</p>
+              <p class="text-sm text-[#666666] mt-1">Formosa Capital, Argentina</p>
+            </div>
+            <p class="text-xs text-[#666666] mt-6 pt-4 border-t border-[#F5F5F5]">
+              Retiro directo por el local o coordiná envío por WhatsApp.
+            </p>
+          </div>
+
+          <!-- Horarios -->
+          <div class="bg-white border border-[#E5E5E5] rounded-lg p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-black text-white rounded-md flex items-center justify-center mb-4">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-xs font-bold tracking-[0.16em] uppercase mb-3">Horarios de atención</h3>
+              <div class="space-y-3 text-sm">
+                <div>
+                  <p class="font-semibold text-black">Domingo a Viernes</p>
+                  <p class="text-[#666666]">9:30 a 12:30 y 17:15 a 21:30 hs</p>
+                </div>
+                <div>
+                  <p class="font-semibold text-black">Sábados</p>
+                  <p class="text-[#666666]">10:00 a 22:00 hs (de corrido)</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-xs text-[#666666] mt-6 pt-4 border-t border-[#F5F5F5]">
+              * En feriados (ej. Año Nuevo) el horario puede variar.
+            </p>
+          </div>
+
+          <!-- Contacto -->
+          <div class="bg-white border border-[#E5E5E5] rounded-lg p-6 flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 bg-black text-white rounded-md flex items-center justify-center mb-4">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-xs font-bold tracking-[0.16em] uppercase mb-3">Contacto directo</h3>
+              <div class="space-y-2 text-sm">
+                <p class="flex items-center gap-2 font-medium text-black">
+                  <i data-lucide="instagram" class="w-4 h-4 text-[#666666]"></i>
+                  <span>@HOUSTON_CLOTHES</span>
+                </p>
+                <p class="flex items-center gap-2 font-medium text-black">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-[#666666]"></i>
+                  <span>3704 013338</span>
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://wa.me/5493704013338"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-2 bg-black text-white py-3 px-4 rounded-md text-xs font-semibold tracking-[0.14em] uppercase hover:bg-[#222222] transition-colors"
+            >
+              Escribir por WhatsApp
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-8 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/70">
+      <div class="tracking-[0.18em] uppercase font-semibold text-white">HOUSTON CLOTHES</div>
+      <div class="text-center sm:text-right">
+        Hipólito Yrigoyen 1106, Formosa Capital &nbsp;•&nbsp; @HOUSTON_CLOTHES &nbsp;•&nbsp; WhatsApp 3704013338
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= DRAWER CARRITO ================= -->
+  <div id="cartOverlay" class="fixed inset-0 bg-black/50 backdrop-blur-[2px] z-50 hidden transition-opacity"></div>
+  <aside
+    id="cartDrawer"
+    class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col"
+    aria-label="Carrito de compras"
+  >
+    <div class="p-5 border-b border-[#E5E5E5] flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+        <h3 class="text-sm font-bold tracking-[0.16em] uppercase">Tu pedido</h3>
+      </div>
+      <button id="closeCartBtn" type="button" class="p-1.5 hover:bg-[#F5F5F5] rounded-md transition-colors">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Lista de items -->
+    <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-4">
+      <!-- Renderizado por JS -->
+    </div>
+
+    <!-- Resumen -->
+    <div class="p-5 border-t border-[#E5E5E5] bg-[#FAFAFA] space-y-4">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-[#666666] uppercase tracking-[0.1em] text-xs font-medium">Total (Efectivo / Transferencia)</span>
+        <span id="cartTotalLabel" class="text-xl font-bold text-black">$ 0</span>
+      </div>
+      <button
+        id="sendWhatsappBtn"
+        type="button"
+        class="w-full bg-black text-white py-3.5 px-4 rounded-md text-xs font-semibold tracking-[0.16em] uppercase flex items-center justify-center gap-2 hover:bg-[#222222] transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
+      >
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Enviar pedido por WhatsApp
+      </button>
+      <p class="text-[11px] text-center text-[#666666]">
+        Se abrirá WhatsApp (3704013338) con el detalle listo para confirmar.
+      </p>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL PANEL ADMIN ================= -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="adminOverlay" class="absolute inset-0 bg-black/60 backdrop-blur-[2px]"></div>
+    <div class="relative bg-white w-full max-w-4xl max-h-[90vh] rounded-lg shadow-2xl flex flex-col overflow-hidden border border-[#E5E5E5]">
+      <!-- Header Modal -->
+      <div class="px-6 py-4 border-b border-[#E5E5E5] flex items-center justify-between bg-black text-white">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="shield" class="w-4 h-4"></i>
+          <h3 class="text-xs sm:text-sm font-bold tracking-[0.16em] uppercase">Panel de Administración — Houston Clothes</h3>
+        </div>
+        <button id="closeAdminBtn" type="button" class="p-1 hover:bg-white/10 rounded transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Vista Login -->
+      <div id="adminLoginView" class="p-8 sm:p-12 max-w-md mx-auto w-full text-center space-y-5">
+        <div class="w-12 h-12 bg-[#F5F5F5] border border-[#E5E5E5] rounded-full flex items-center justify-center mx-auto">
+          <i data-lucide="lock" class="w-5 h-5 text-black"></i>
+        </div>
+        <div>
+          <h4 class="text-lg font-bold tracking-tight uppercase">Acceso Privado</h4>
+          <p class="text-xs text-[#666666] mt-1">Ingresá la clave para editar precios y stock en tiempo real.</p>
+        </div>
+        <form id="adminLoginForm" class="space-y-3 text-left">
+          <div>
+            <label for="adminPasswordInput" class="block text-[11px] font-semibold tracking-[0.12em] uppercase text-[#666666] mb-1">Clave de acceso</label>
+            <input
+              id="adminPasswordInput"
+              type="password"
+              placeholder="Ingresar clave"
+              class="w-full border border-[#E5E5E5] focus:border-black outline-none px-3.5 py-2.5 rounded-md text-sm transition-colors"
+              required
+            />
+          </div>
+          <p id="adminLoginError" class="text-xs text-red-600 hidden">Clave incorrecta. Probá nuevamente.</p>
+          <button
+            type="submit"
+            class="w-full bg-black text-white py-2.5 rounded-md text-xs font-semibold tracking-[0.14em] uppercase hover:bg-[#222222] transition-colors"
+          >
+            Ingresar
+          </button>
+        </form>
+        <p class="text-[11px] text-[#666666] bg-[#F5F5F5] py-2 px-3 rounded-md">
+          Modo demo: la clave es <strong class="text-black">admin</strong>
+        </p>
+      </div>
+
+      <!-- Vista Gestión -->
+      <div id="adminDashboardView" class="hidden flex-1 overflow-y-auto p-5 sm:p-6 space-y-6 bg-[#FAFAFA]">
+        <!-- Barra superior del dashboard -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E5E5E5]">
+          <div>
+            <h4 class="text-sm font-bold uppercase tracking-[0.12em]">Gestión de Precios y Stock</h4>
+            <p class="text-xs text-[#666666]">Los cambios se guardan automáticamente en este navegador y actualizan la vidriera al instante.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              id="toggleNewProductBtn"
+              type="button"
+              class="bg-black text-white px-3.5 py-2 rounded-md text-xs font-semibold tracking-[0.1em] uppercase hover:bg-[#222222] transition-colors flex items-center gap-1.5"
+            >
+              <i data-lucide="plus" class="w-4 h-4"></i>
+              Nuevo producto
+            </button>
+            <button
+              id="resetDemoDataBtn"
+              type="button"
+              class="bg-white border border-[#E5E5E5] text-[#666666] hover:text-black hover:border-black px-3 py-2 rounded-md text-xs font-medium transition-colors"
+              title="Restaurar datos de ejemplo"
+            >
+              Restaurar demo
+            </button>
+          </div>
+        </div>
+
+        <!-- Formulario Nuevo Producto (colapsable) -->
+        <form id="newProductForm" class="hidden bg-white border border-[#E5E5E5] rounded-lg p-5 space-y-4 animate-fade">
+          <div class="flex items-center justify-between">
+            <h5 class="text-xs font-bold uppercase tracking-[0.14em]">Agregar nuevo producto</h5>
+            <button id="cancelNewProductBtn" type="button" class="text-xs text-[#666666] hover:text-black">Cancelar</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-semibold uppercase text-[#666666] mb-1">Nombre del producto</label>
+              <input id="npName" type="text" required placeholder="Ej: Remera Heavy Boxy Blanca" class="w-full border border-[#E5E5E5] focus:border-black outline-none px-3 py-2 rounded-md text-sm" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold uppercase text-[#666666] mb-1">Categoría</label>
+              <select id="npCategory" class="w-full border border-[#E5E5E5] focus:border-black outline-none px-3 py-2 rounded-md text-sm bg-white">
+                <option value="Remeras">Remeras</option>
+                <option value="Zapatillas">Zapatillas</option>
+                <option value="Bermudas">Bermudas</option>
+                <option value="Jeans">Jeans</option>
+                <option value="Buzos">Buzos</option>
+                <option value="Pantalones">Pantalones</option>
+                <option value="Accesorios">Accesorios</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold uppercase text-[#666666] mb-1">Precio (ARS)</label>
+              <input id="npPrice" type="number" min="0" step="100" required placeholder="25000" class="w-full border border-[#E5E5E5] focus:border-black outline-none px-3 py-2 rounded-md text-sm" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-semibold uppercase text-[#666666] mb-1">Stock inicial por talle</label>
+              <input id="npStock" type="number" min="0" required value="3" class="w-full border border-[#E5E5E5] focus:border-black outline-none px-3 py-2 rounded-md text-sm" />
+            </div>
+            <div class="flex items-end">
+              <button type="submit" class="w-full bg-black text-white py-2 px-4 rounded-md text-xs font-semibold uppercase tracking-[0.12em] hover:bg-[#222222] transition-colors">
+                Guardar producto
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Lista de productos en Admin -->
+        <div id="adminProductsList" class="space-y-4">
+          <!-- Renderizado por JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notificación -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] bg-black text-white text-xs font-medium tracking-[0.06em] px-5 py-3 rounded-md shadow-xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <i data-lucide="check" class="w-4 h-4"></i>
+    <span id="toastMessage">Acción completada</span>
+  </div>
+
+  <script>
+    // ================== CONFIGURACIÓN Y DATOS INICIALES ==================
+    const STORAGE_KEY = 'houston_clothes_products_v1';
+    const CART_KEY = 'houston_clothes_cart_v1';
+    const WHATSAPP_NUMBER = '5493704013338';
+    const CATEGORIES = ['Todos', 'Remeras', 'Zapatillas', 'Bermudas', 'Jeans', 'Buzos', 'Pantalones', 'Accesorios'];
+    const SIZES_CLOTHING = ['S', 'M', 'L', 'XL'];
+    const SIZES_SHOES = ['38', '39', '40', '41', '42', '43', '44'];
+
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'p1',
+        name: 'Remera Oversize Boxy Negra',
+        category: 'Remeras',
+        price: 25000,
+        subtitle: 'Algodón pesado 24/1',
+        stock: { S: 3, M: 5, L: 2, XL: 0 }
+      },
+      {
+        id: 'p2',
+        name: 'Remera Essential Blanca',
+        category: 'Remeras',
+        price: 22000,
+        subtitle: 'Corte relajado unisex',
+        stock: { S: 4, M: 6, L: 4, XL: 2 }
+      },
+      {
+        id: 'p3',
+        name: 'Zapatillas Urban Low B&N',
+        category: 'Zapatillas',
+        price: 89000,
+        subtitle: 'Cuero ecológico premium',
+        stock: { '38': 1, '39': 2, '40': 0, '41': 3, '42': 2, '43': 1, '44': 0 }
+      },
+      {
+        id: 'p4',
+        name: 'Zapatillas Chunky Monochrome',
+        category: 'Zapatillas',
+        price: 98000,
+        subtitle: 'Suela alta amortiguada',
+        stock: { '38': 0, '39': 1, '40': 2, '41': 2, '42': 1, '43': 0, '44': 1 }
+      },
+      {
+        id: 'p5',
+        name: 'Bermuda Cargo Gabardina',
+        category: 'Bermudas',
+        price: 36000,
+        subtitle: 'Color negro mate',
+        stock: { S: 2, M: 4, L: 3, XL: 1 }
+      },
+      {
+        id: 'p6',
+        name: 'Jean Baggy Lavado Negro',
+        category: 'Jeans',
+        price: 54000,
+        subtitle: 'Denim rígido 14oz',
+        stock: { S: 1, M: 3, L: 2, XL: 0 }
+      },
+      {
+        id: 'p7',
+        name: 'Buzo Hoodie Heavyweight',
+        category: 'Buzos',
+        price: 62000,
+        subtitle: 'Frisa invisible negra',
+        stock: { S: 2, M: 2, L: 1, XL: 2 }
+      },
+      {
+        id: 'p8',
+        name: 'Pantalón Sastrero Relaxed',
+        category: 'Pantalones',
+        price: 49000,
+        subtitle: 'Caída recta elegante',
+        stock: { S: 0, M: 3, L: 2, XL: 1 }
+      },
+      {
+        id: 'p9',
+        name: 'Gorra Dad Hat HC Minimal',
+        category: 'Accesorios',
+        price: 18000,
+        subtitle: 'Bordado tono sobre tono',
+        stock: { S: 5, M: 5, L: 5, XL: 5 }
+      }
+    ];
+
+    // Estado
+    let products = loadProducts();
+    let cart = loadCart();
+    let activeCategory = 'Todos';
+    let selectedSizes = {}; // { productId: size }
+    let isAdminAuthenticated = false;
+
+    // ================== UTILIDADES ==================
+    function formatARS(num) {
+      return '$ ' + Number(num || 0).toLocaleString('es-AR');
+    }
+
+    function loadProducts() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        return saved ? JSON.parse(saved) : JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+      }
+    }
+
+    function saveProducts() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(products));
+      } catch (e) {
+        console.error('Error guardando productos:', e);
+      }
+    }
+
+    function loadCart() {
+      try {
+        const saved = localStorage.getItem(CART_KEY);
+        return saved ? JSON.parse(saved) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      } catch (e) {
+        console.error('Error guardando carrito:', e);
+      }
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2500);
+    }
+
+    // Ilustraciones minimalistas SVG por categoría
+    function getCategorySVG(category) {
+      const baseClass = 'w-24 h-24 text-black/80 transition-transform duration-300 group-hover:scale-105';
+      switch (category) {
+        case 'Remeras':
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M25 22 L38 16 C42 24 58 24 62 16 L75 22 L90 38 L78 48 L70 40 L70 84 L30 84 L30 40 L22 48 L10 38 Z" fill="#FFFFFF" />
+          </svg>`;
+        case 'Zapatillas':
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M12 64 L16 40 L34 40 L48 54 C62 54 78 56 88 64 L88 72 L12 72 Z" fill="#FFFFFF" />
+            <line x1="12" y1="67" x2="88" y2="67" />
+            <line x1="36" y1="45" x2="43" y2="41" />
+            <line x1="41" y1="50" x2="48" y2="46" />
+          </svg>`;
+        case 'Bermudas':
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M24 22 L76 22 L82 68 L54 68 L50 48 L46 68 L18 68 Z" fill="#FFFFFF" />
+            <line x1="24" y1="30" x2="76" y2="30" />
+          </svg>`;
+        case 'Jeans':
+        case 'Pantalones':
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M28 16 L72 16 L78 86 L54 86 L50 44 L46 86 L22 86 Z" fill="#FFFFFF" />
+            <line x1="28" y1="25" x2="72" y2="25" />
+          </svg>`;
+        case 'Buzos':
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M34 24 C34 12 66 12 66 24 L82 32 L88 72 L74 74 L68 46 L68 82 L32 82 L32 46 L26 74 L12 72 L18 32 Z" fill="#FFFFFF" />
+            <path d="M38 66 L62 66 L60 76 L40 76 Z" />
+          </svg>`;
+        default: // Accesorios
+          return `<svg class="${baseClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M20 60 C20 34 72 34 72 60 Z" fill="#FFFFFF" />
+            <path d="M20 60 L90 64 C90 68 82 70 68 68 L20 64 Z" fill="#FFFFFF" />
+          </svg>`;
+      }
+    }
+
+    // ================== RENDERIZADO DE FILTROS Y CATÁLOGO ==================
+    function renderCategories() {
+      const container = document.getElementById('categoryFilters');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const active = cat === activeCategory;
+        return `
+          <button
+            type="button"
+            onclick="selectCategory('${cat}')"
+            class="px-4 py-2 rounded-full text-xs font-semibold tracking-[0.1em] uppercase whitespace-nowrap transition-all border ${
+              active
+                ? 'bg-black text-white border-black'
+                : 'bg-white text-[#666666] border-[#E5E5E5] hover:border-black hover:text-black'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderProducts();
+    }
+
+    function selectSize(productId, size) {
+      selectedSizes[productId] = size;
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('productsGrid');
+      const countLabel = document.getElementById('productCountLabel');
+      const filtered = activeCategory === 'Todos'
+        ? products
+        : products.filter(p => p.category === activeCategory);
+
+      countLabel.textContent = `${filtered.length} ${filtered.length === 1 ? 'producto' : 'productos'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full py-16 text-center text-sm text-[#666666] border border-dashed border-[#E5E5E5] rounded-lg">
+            No hay productos cargados en la categoría <strong>${activeCategory}</strong>.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(product => {
+        const sizes = Object.keys(product.stock);
+        const totalStock = Object.values(product.stock).reduce((a, b) => a + Number(b), 0);
+
+        // Si el talle seleccionado previamente se quedó sin stock, limpiarlo
+        let currentSize = selectedSizes[product.id];
+        if (currentSize && (!product.stock[currentSize] || product.stock[currentSize] <= 0)) {
+          currentSize = null;
+          delete selectedSizes[product.id];
+        }
+
+        const sizesHTML = sizes.map(size => {
+          const qty = Number(product.stock[size] || 0);
+          const isOut = qty <= 0;
+          const isSelected = currentSize === size;
+          return `
+            <button
+              type="button"
+              ${isOut ? 'disabled' : `onclick="selectSize('${product.id}', '${size}')"`}
+              title="${isOut ? 'Agotado' : `Stock disponible: ${qty}`}"
+              class="min-w-[38px] h-9 px-2 rounded-md text-xs font-semibold border transition-all relative ${
+                isOut
+                  ? 'border-[#E5E5E5] text-[#A3A3A3] bg-[#F5F5F5] line-through cursor-not-allowed'
+                  : isSelected
+                    ? 'border-black bg-black text-white'
+                    : 'border-[#E5E5E5] bg-white text-black hover:border-black'
+              }"
+            >
+              ${size}
+            </button>
+          `;
+        }).join('');
+
+        return `
+          <article class="group bg-white border border-[#E5E5E5] rounded-lg overflow-hidden flex flex-col justify-between hover:border-black/40 transition-colors animate-fade">
+            <!-- Imagen / Placeholder minimalista -->
+            <div>
+              <div class="relative bg-[#F5F5F5] aspect-square flex items-center justify-center p-6 border-b border-[#E5E5E5]">
+                <span class="absolute top-3 left-3 text-[10px] font-semibold tracking-[0.14em] uppercase bg-white border border-[#E5E5E5] px-2 py-0.5 rounded">
+                  ${product.category}
+                </span>
+                ${totalStock === 0 ? `
+                  <span class="absolute top-3 right-3 text-[10px] font-bold tracking-[0.14em] uppercase bg-black text-white px-2 py-0.5 rounded">
+                    Agotado
+                  </span>
+                ` : ''}
+                ${getCategorySVG(product.category)}
+              </div>
+
+              <!-- Info -->
+              <div class="p-4 space-y-3">
+                <div>
+                  <h3 class="text-sm font-bold text-black leading-snug">${product.name}</h3>
+                  <p class="text-xs text-[#666666] mt-0.5">${product.subtitle || 'Colección Houston Clothes'}</p>
+                </div>
+
+                <div>
+                  <p class="text-lg font-extrabold text-black">${formatARS(product.price)}</p>
+                  <p class="text-[11px] text-[#666666]">Efectivo / Transferencia</p>
+                </div>
+
+                <!-- Talles -->
+                <div>
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[10px] font-semibold tracking-[0.12em] uppercase text-[#666666]">Talle</span>
+                    ${currentSize ? `<span class="text-[10px] font-medium text-black">Stock: ${product.stock[currentSize]}</span>` : ''}
+                  </div>
+                  <div class="flex flex-wrap gap-1.5">
+                    ${sizesHTML}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Botón agregar -->
+            <div class="p-4 pt-0">
+              <button
+                type="button"
+                onclick="addToCart('${product.id}')"
+                ${totalStock === 0 ? 'disabled' : ''}
+                class="w-full py-2.5 px-4 rounded-md text-xs font-semibold tracking-[0.12em] uppercase transition-colors flex items-center justify-center gap-2 ${
+                  totalStock === 0
+                    ? 'bg-[#E5E5E5] text-[#666666] cursor-not-allowed'
+                    : 'bg-black text-white hover:bg-[#222222]'
+                }"
+              >
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                ${totalStock === 0 ? 'Sin stock' : 'Agregar al carrito'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    // ================== CARRITO ==================
+    function addToCart(productId) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+
+      const size = selectedSizes[productId];
+      if (!size) {
+        showToast('Elegí un talle disponible antes de agregar.');
+        return;
+      }
+
+      const maxStock = Number(product.stock[size] || 0);
+      if (maxStock <= 0) {
+        showToast('Ese talle está agotado.');
+        return;
+      }
+
+      const existing = cart.find(item => item.productId === productId && item.size === size);
+      if (existing) {
+        if (existing.qty >= maxStock) {
+          showToast(`Solo quedan ${maxStock} en stock para talle ${size}.`);
+          return;
+        }
+        existing.qty += 1;
+      } else {
+        cart.push({
+          productId,
+          size,
+          qty: 1
+        });
+      }
+
+      saveCart();
+      renderCart();
+      showToast(`Agregado: ${product.name} (${size})`);
+    }
+
+    function updateCartQty(productId, size, delta) {
+      const product = products.find(p => p.id === productId);
+      const item = cart.find(i => i.productId === productId && i.size === size);
+      if (!item || !product) return;
+
+      const maxStock = Number(product.stock[size] || 0);
+      const newQty = item.qty + delta;
+
+      if (newQty <= 0) {
+        cart = cart.filter(i => !(i.productId === productId && i.size === size));
+      } else if (newQty > maxStock) {
+        showToast(`Stock máximo disponible: ${maxStock}`);
+        return;
+      } else {
+        item.qty = newQty;
+      }
+
+      saveCart();
+      renderCart();
+    }
+
+    function removeFromCart(productId, size) {
+      cart = cart.filter(i => !(i.productId === productId && i.size === size));
+      saveCart();
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalLabel = document.getElementById('cartTotalLabel');
+      const badge = document.getElementById('cartCountBadge');
+      const sendBtn = document.getElementById('sendWhatsappBtn');
+
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      badge.textContent = totalItems;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center text-[#666666] py-16">
+            <i data-lucide="shopping-bag" class="w-10 h-10 mb-3 opacity-30"></i>
+            <p class="text-sm font-medium text-black">Tu carrito está vacío</p>
+            <p class="text-xs mt-1">Elegí un producto y su talle para armar tu pedido.</p>
+          </div>
+        `;
+        totalLabel.textContent = '$ 0';
+        sendBtn.disabled = true;
+        lucide.createIcons();
+        return;
+      }
+
+      let total = 0;
+      container.innerHTML = cart.map(item => {
+        const product = products.find(p => p.id === item.productId);
+        if (!product) return '';
+        const subtotal = product.price * item.qty;
+        total += subtotal;
+        return `
+          <div class="border border-[#E5E5E5] rounded-lg p-3.5 bg-white flex flex-col gap-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <h4 class="text-sm font-bold text-black leading-tight">${product.name}</h4>
+                <p class="text-xs text-[#666666] mt-0.5">Talle: <strong class="text-black">${item.size}</strong> &nbsp;•&nbsp; ${formatARS(product.price)} c/u</p>
+              </div>
+              <button
+                type="button"
+                onclick="removeFromCart('${item.productId}', '${item.size}')"
+                class="text-[#A3A3A3] hover:text-black transition-colors"
+                title="Eliminar"
+              >
+                <i data-lucide="trash-2" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <div class="inline-flex items-center border border-[#E5E5E5] rounded-md overflow-hidden">
+                <button
+                  type="button"
+                  onclick="updateCartQty('${item.productId}', '${item.size}', -1)"
+                  class="w-8 h-8 flex items-center justify-center hover:bg-[#F5F5F5] text-sm font-bold"
+                >-</button>
+                <span class="w-8 text-center text-xs font-bold">${item.qty}</span>
+                <button
+                  type="button"
+                  onclick="updateCartQty('${item.productId}', '${item.size}', 1)"
+                  class="w-8 h-8 flex items-center justify-center hover:bg-[#F5F5F5] text-sm font-bold"
+                >+</button>
+              </div>
+              <span class="text-sm font-bold text-black">${formatARS(subtotal)}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      totalLabel.textContent = formatARS(total);
+      sendBtn.disabled = false;
+      lucide.createIcons();
+    }
+
+    function sendOrderByWhatsApp() {
+      if (cart.length === 0) return;
+
+      let total = 0;
+      const lines = cart.map(item => {
+        const p = products.find(prod => prod.id === item.productId);
+        if (!p) return '';
+        const sub = p.price * item.qty;
+        total += sub;
+        return `• ${item.qty}x ${p.name} (Talle ${item.size}) — ${formatARS(sub)}`;
+      }).filter(Boolean);
+
+      const message = [
+        'Hola *Houston Clothes*! Quiero hacer este pedido desde la web:',
+        '',
+        ...lines,
+        '',
+        `*Total (Efectivo / Transferencia): ${formatARS(total)}*`,
+        '',
+        '¿Me confirmás disponibilidad?'
+      ].join('\n');
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    // Drawer helpers
+    const cartDrawer = document.getElementById('cartDrawer');
+    const cartOverlay = document.getElementById('cartOverlay');
+    function openCart() {
+      cartOverlay.classList.remove('hidden');
+      cartDrawer.classList.remove('translate-x-full');
+    }
+    function closeCart() {
+      cartOverlay.classList.add('hidden');
+      cartDrawer.classList.add('translate-x-full');
+    }
+
+    // ================== PANEL DE ADMINISTRACIÓN ==================
+    const adminModal = document.getElementById('adminModal');
+    const adminLoginView = document.getElementById('adminLoginView');
+    const adminDashboardView = document.getElementById('adminDashboardView');
+
+    function openAdmin() {
+      adminModal.classList.remove('hidden');
+      adminModal.classList.add('flex');
+      if (isAdminAuthenticated) {
+        adminLoginView.classList.add('hidden');
+        adminDashboardView.classList.remove('hidden');
+        renderAdminProducts();
+      } else {
+        adminLoginView.classList.remove('hidden');
+        adminDashboardView.classList.add('hidden');
+        document.getElementById('adminPasswordInput').value = '';
+        document.getElementById('adminLoginError').classList.add('hidden');
+      }
+      lucide.createIcons();
+    }
+
+    function closeAdmin() {
+      adminModal.classList.add('hidden');
+      adminModal.classList.remove('flex');
+    }
+
+    function renderAdminProducts() {
+      const container = document.getElementById('adminProductsList');
+      container.innerHTML = products.map(product => {
+        const sizesHTML = Object.keys(product.stock).map(size => {
+          const qty = Number(product.stock[size] || 0);
+          return `
+            <div class="flex items-center gap-1.5 bg-[#FAFAFA] border border-[#E5E5E5] rounded-md px-2 py-1.5">
+              <span class="text-xs font-bold w-6">${size}</span>
+              <button
+                type="button"
+                onclick="adminAdjustStock('${product.id}', '${size}', -1)"
+                class="w-6 h-6 bg-white border border-[#E5E5E5] hover:bg-black hover:text-white rounded text-[11px] font-bold transition-colors"
+                title="Marcar 1 vendido"
+              >-1</button>
+              <span class="text-xs font-semibold min-w-[20px] text-center ${qty === 0 ? 'text-red-600' : 'text-black'}">${qty}</span>
+              <button
+                type="button"
+                onclick="adminAdjustStock('${product.id}', '${size}', 1)"
+                class="w-6 h-6 bg-white border border-[#E5E5E5] hover:bg-black hover:text-white rounded text-[11px] font-bold transition-colors"
+                title="Sumar 1 al stock"
+              >+1</button>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="bg-white border border-[#E5E5E5] rounded-lg p-4 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <span class="text-[10px] font-semibold tracking-[0.14em] uppercase text-[#666666]">${product.category}</span>
+                <h5 class="text-sm font-bold text-black">${product.name}</h5>
+              </div>
+              <div class="flex items-center gap-2">
+                <label class="text-[11px] font-semibold uppercase text-[#666666]">Precio $</label>
+                <input
+                  type="number"
+                  min="0"
+                  step="100"
+                  value="${product.price}"
+                  onchange="adminUpdatePrice('${product.id}', this.value)"
+                  class="w-28 border border-[#E5E5E5] focus:border-black outline-none px-2.5 py-1.5 rounded-md text-sm font-bold"
+                />
+                <button
+                  type="button"
+                  onclick="adminDeleteProduct('${product.id}')"
+                  class="p-1.5 text-[#A3A3A3] hover:text-red-600 transition-colors"
+                  title="Eliminar producto"
+                >
+                  <i data-lucide="trash-2" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-[#F5F5F5]">
+              <p class="text-[10px] font-semibold tracking-[0.12em] uppercase text-[#666666] mb-2">Stock por talle (tocá -1 vendido para descontar)</p>
+              <div class="flex flex-wrap gap-2">
+                ${sizesHTML}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    function adminUpdatePrice(productId, newPrice) {
+      const p = products.find(item => item.id === productId);
+      if (!p) return;
+      const parsed = Number(newPrice);
+      if (isNaN(parsed) || parsed < 0) return;
+      p.price = parsed;
+      saveProducts();
+      renderProducts();
+      renderCart();
+      showToast(`Precio actualizado: ${formatARS(parsed)}`);
+    }
+
+    function adminAdjustStock(productId, size, delta) {
+      const p = products.find(item => item.id === productId);
+      if (!p) return;
+      const current = Number(p.stock[size] || 0);
+      const next = Math.max(0, current + delta);
+      p.stock[size] = next;
+      saveProducts();
+      renderAdminProducts();
+      renderProducts();
+      renderCart();
+      if (delta < 0) {
+        showToast(`${p.name} (${size}): -1 vendido (quedan ${next})`);
+      } else {
+        showToast(`${p.name} (${size}): stock ahora en ${next}`);
+      }
+    }
+
+    function adminDeleteProduct(productId) {
+      products = products.filter(p => p.id !== productId);
+      cart = cart.filter(i => i.productId !== productId);
+      saveProducts();
+      saveCart();
+      renderAdminProducts();
+      renderProducts();
+      renderCart();
+      showToast('Producto eliminado.');
+    }
+
+    // ================== EVENT LISTENERS ==================
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+    document.getElementById('sendWhatsappBtn').addEventListener('click', sendOrderByWhatsApp);
+
+    document.getElementById('openAdminBtn').addEventListener('click', openAdmin);
+    document.getElementById('closeAdminBtn').addEventListener('click', closeAdmin);
+    document.getElementById('adminOverlay').addEventListener('click', closeAdmin);
+
+    document.getElementById('adminLoginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('adminPasswordInput').value.trim();
+      if (input === 'admin') {
+        isAdminAuthenticated = true;
+        adminLoginView.classList.add('hidden');
+        adminDashboardView.classList.remove('hidden');
+        renderAdminProducts();
+        showToast('Sesión iniciada en Panel Admin.');
+      } else {
+        document.getElementById('adminLoginError').classList.remove('hidden');
+      }
+    });
+
+    const newProductForm = document.getElementById('newProductForm');
+    document.getElementById('toggleNewProductBtn').addEventListener('click', () => {
+      newProductForm.classList.toggle('hidden');
+    });
+    document.getElementById('cancelNewProductBtn').addEventListener('click', () => {
+      newProductForm.classList.add('hidden');
+    });
+
+    newProductForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('npName').value.trim();
+      const category = document.getElementById('npCategory').value;
+      const price = Number(document.getElementById('npPrice').value || 0);
+      const stockQty = Math.max(0, Number(document.getElementById('npStock').value || 0));
+
+      const sizeList = category === 'Zapatillas' ? SIZES_SHOES : SIZES_CLOTHING;
+      const stockObj = {};
+      sizeList.forEach(s => { stockObj[s] = stockQty; });
+
+      products.unshift({
+        id: 'p_' + Date.now(),
+        name,
+        category,
+        price,
+        subtitle: 'Nuevo ingreso',
+        stock: stockObj
+      });
+
+      saveProducts();
+      renderAdminProducts();
+      renderProducts();
+      newProductForm.reset();
+      document.getElementById('npStock').value = '3';
+      newProductForm.classList.add('hidden');
+      showToast('Producto agregado al catálogo.');
+    });
+
+    document.getElementById('resetDemoDataBtn').addEventListener('click', () => {
+      products = JSON.parse(JSON.stringify(DEFAULT_PRODUCTS));
+      cart = [];
+      saveProducts();
+      saveCart();
+      renderAdminProducts();
+      renderProducts();
+      renderCart();
+      showToast('Catálogo demo restaurado.');
+    });
+
+    // Inicialización
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCategories();
+      renderProducts();
+      renderCart();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
